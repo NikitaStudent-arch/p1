@@ -1,0 +1,17 @@
+2
+Petrov
+Ivan
+0547893132
+0548889191
+Kyiv, Shevchenko St. 12, apt. 45
+ivanpetrov1999@gmail.com
+1 5 1999
+Friends
+Bondar
+Serhii
+0647009134
+0641418960
+Lviv, Franka St. 8, apt. 12
+ser_bondar@gmail.com
+13 10 2001
+Collegues
